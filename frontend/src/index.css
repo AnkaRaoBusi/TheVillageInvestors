@@ -1396,3 +1396,119 @@ img { max-width: 100%; height: auto; display: block; }
   .pillar-desc { width: 100%; margin-top: 10px; margin-bottom: 14px; }
   .pillar-cta { width: 100%; }
 }
+
+/* ===== NAVBAR TOPBAR ===== */
+.navbar-topbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1001;
+  height: 36px;
+  background: var(--forest);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 5%;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+.navbar-topbar-tagline {
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.45);
+}
+
+.navbar-social {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.navbar-social-link {
+  width: 26px; height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--warm-gray);
+  transition: color 0.3s ease, transform 0.3s ease;
+  border-radius: 2px;
+}
+
+.navbar-social-link:hover {
+  transform: translateY(-2px);
+}
+
+/* Push navbar down to account for topbar */
+.navbar {
+  top: 36px !important;
+}
+
+/* Push hero down */
+.hero-slider,
+.hero-placeholder {
+  margin-top: 116px !important;
+}
+
+/* Mobile nav social row */
+.nav-social-mobile {
+  display: none;
+  padding: 14px 0;
+  gap: 12px;
+  border-top: 1px solid var(--light-border);
+  margin-top: 4px;
+}
+
+/* ===== SOCIAL SHARE on Blog Detail ===== */
+.social-share {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 40px;
+  padding-top: 32px;
+  border-top: 1px solid var(--light-border);
+  flex-wrap: wrap;
+}
+
+.social-share-label {
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--warm-gray);
+}
+
+.social-share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border: 1px solid var(--light-border);
+  background: var(--white);
+  font-size: 0.82rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: var(--charcoal);
+  font-family: var(--font-body);
+}
+
+.social-share-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+/* ===== RESPONSIVE UPDATES ===== */
+@media (max-width: 768px) {
+  .navbar-topbar { display: none; }
+  .navbar { top: 0 !important; }
+  .hero-slider, .hero-placeholder { margin-top: 80px !important; }
+
+  .nav-social-mobile {
+    display: flex !important;
+  }
+
+  .nav-links {
+    top: 80px !important;
+  }
+}
