@@ -32,7 +32,7 @@ const TelegramIcon = () => (
 const socialLinks = [
   { Icon: FacebookIcon,  label: 'Facebook',  href: 'https://facebook.com',  color: '#1877F2' },
   { Icon: InstagramIcon, label: 'Instagram', href: 'https://instagram.com', color: '#E1306C' },
-  { Icon: YoutubeIcon,   label: 'YouTube',   href: 'https://youtube.com',   color: '#FF0000' },
+  { Icon: YoutubeIcon,   label: 'YouTube',   href: 'https://www.youtube.com/@thevillageinvestors-02',   color: '#FF0000' },
   { Icon: TelegramIcon,  label: 'Telegram',  href: 'https://t.me',          color: '#0088CC' },
 ];
 
