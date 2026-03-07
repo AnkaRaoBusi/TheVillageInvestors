@@ -30,10 +30,10 @@ const TelegramIcon = () => (
 );
 
 const socialLinks = [
-  { Icon: FacebookIcon,  label: 'Facebook',  href: 'https://facebook.com',  color: '#1877F2' },
-  { Icon: InstagramIcon, label: 'Instagram', href: 'https://instagram.com', color: '#E1306C' },
+  { Icon: FacebookIcon,  label: 'Facebook',  href: 'https://www.facebook.com/profile.php?id=61586710155207',  color: '#1877F2' },
+  { Icon: InstagramIcon, label: 'Instagram', href: 'https://www.instagram.com/the_village_investors', color: '#E1306C' },
   { Icon: YoutubeIcon,   label: 'YouTube',   href: 'https://www.youtube.com/@thevillageinvestors-02',   color: '#FF0000' },
-  { Icon: TelegramIcon,  label: 'Telegram',  href: 'https://t.me',          color: '#0088CC' },
+  { Icon: TelegramIcon,  label: 'Telegram',  href: 'https://t.me/thevillageinvestors',          color: '#0088CC' },
 ];
 
 const Footer = () => {
