@@ -33,15 +33,15 @@ const ContactSection = () => {
           </p>
           <div className="contact-detail">
             <div className="contact-detail-icon">✉</div>
-            <span className="contact-detail-text">hello@thevillageinvestors.com</span>
+            <span className="contact-detail-text">rootscompetitiveacademy@gmail.com</span>
           </div>
           <div className="contact-detail">
             <div className="contact-detail-icon">☎</div>
-            <span className="contact-detail-text">+1 (800) VILLAGE</span>
+            <span className="contact-detail-text">+91 92475 22063</span>
           </div>
           <div className="contact-detail">
             <div className="contact-detail-icon">⌂</div>
-            <span className="contact-detail-text">The Village Investors HQ</span>
+            <span className="contact-detail-text">The Village Investors - Hyderabad, India</span>
           </div>
         </div>
 
